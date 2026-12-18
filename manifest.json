@@ -1,0 +1,190 @@
+{
+  "schema": "clawhunt-4649-wip-evidence/1",
+  "project_id": 4649,
+  "project_name": "余烬 EMBER",
+  "submission_status": "WIP_INCOMPLETE_NOT_FINAL_NOT_ACCEPTED",
+  "rights_status": "OPEN",
+  "generated_at": "2026-12-18T03:49:57.381294+00:00",
+  "final_film_included": false,
+  "native_blend_included": false,
+  "independent_zero_blockers_major": false,
+  "file_count": 34,
+  "total_bytes": 8041947,
+  "notes": [
+    "Public redacted snapshot only; no machine-local absolute paths or credentials.",
+    "Preview is from earlier candidate_v1 frames plus reused procedural audio, not from the latest r17 snapshot; not a final mix.",
+    "Historical independent reviews reported FAIL; no new independent 0B/0M report exists for r17."
+  ],
+  "files": [
+    {
+      "path": "DELIVERY-STATUS.md",
+      "bytes": 892,
+      "sha256": "7ea64466404c7e46a092d1d85f68324c0ab5117ed59f350ac894497cc5cdeaa6"
+    },
+    {
+      "path": "LICENSE-NOTICE.md",
+      "bytes": 660,
+      "sha256": "1c80ce1db512e27479bf4fbcade4c67d72672569c9ad0ae62f47c9bc79fb91be"
+    },
+    {
+      "path": "previews/EMBER_rework2_WIP_preview_640x360.mp4",
+      "bytes": 2295007,
+      "sha256": "a7da618546aa841641eaedfaf35f11d14d76d582a5f3ac4569ebae011af38944"
+    },
+    {
+      "path": "previews/rework2_r17_WIP_contact_sheet.png",
+      "bytes": 1215293,
+      "sha256": "ab3d5b97052dec4470ec05b4a3dcf809954733683077043ceed83dccf15b61b3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3956,
+      "sha256": "f1fd1628b54a120b0c4219de766ae51f0deaef228cd99222d7996902ea503d57"
+    },
+    {
+      "path": "reviews/ART-GATE1-RW1.md",
+      "bytes": 18887,
+      "sha256": "7fad6432d908537edb668fcd5d6e5e131b39548908e16103983610151a377919"
+    },
+    {
+      "path": "reviews/ART-GATE1.md",
+      "bytes": 16049,
+      "sha256": "50c7445d9b0cd51e013e4ce7cca95de1d9b92283093470a43109d3f86b23cbf7"
+    },
+    {
+      "path": "reviews/ART-R9-REVIEW.md",
+      "bytes": 15025,
+      "sha256": "db7cf0d6127a3c72e5765372507fa5cad2cedb5728b0c9befa0c3eba90f369c2"
+    },
+    {
+      "path": "reviews/QA-GATE1-RW1.path-redacted.md",
+      "bytes": 28790,
+      "sha256": "0ebea7a255e9dee1483d40644bd2e06b529ccc994c2e17f322295839915ea9e0"
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 8635,
+      "sha256": "fd7130140666b2b334c44c224cddf7018b89e7319e701511a37bda81f564213d"
+    },
+    {
+      "path": "source/rework2/build_scene.py",
+      "bytes": 7522,
+      "sha256": "f3a433342cf58ed895c5e5d46a256fd3448c364d245054835ffb65cbcc2a4916"
+    },
+    {
+      "path": "source/rework2/ember_anim.py",
+      "bytes": 29229,
+      "sha256": "2024dbfdb5a14552ade427be97a833e56ceb6771760a3f65f2d008176f026689"
+    },
+    {
+      "path": "source/rework2/ember_chars.py",
+      "bytes": 29065,
+      "sha256": "3717cbe96907fabee50310805edb1c8830550e0f912ab1c645d24fc1b9cba62b"
+    },
+    {
+      "path": "source/rework2/ember_lib.py",
+      "bytes": 14867,
+      "sha256": "c57b170d5de90b100c58e029802dba7c0a2346f8338a25076378bfeaa2e6bcf1"
+    },
+    {
+      "path": "source/rework2/ember_old.py",
+      "bytes": 66983,
+      "sha256": "e81d517c64c1ca2d8188d81ca3887f68d28c2f1424325c980285ff479e64a4bb"
+    },
+    {
+      "path": "source/rework2/ember_rig.py",
+      "bytes": 20602,
+      "sha256": "871bbac6d7a2e7b014fa76bd4f37785fc719e725f4601163472f036c516dfe02"
+    },
+    {
+      "path": "source/rework2/ember_set.py",
+      "bytes": 35047,
+      "sha256": "925a2808ec7fa65aac76b084e999dcb3b9266d1a84a6208ee560d1e9fce8909b"
+    },
+    {
+      "path": "source/rework2/render_lowres.py",
+      "bytes": 4602,
+      "sha256": "f82c2676e0f75f5c94bff87f609671883010dd560ae1656cee92c503a911fd8b"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0001.png",
+      "bytes": 231852,
+      "sha256": "7e67f0b7e55aa88795d042e301140f4ec5cd179c59aed30ed76b32eb578392ef"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0045.png",
+      "bytes": 231313,
+      "sha256": "4cf27bfdde6bbc54f593dbf28e54a1c61d2fbe3ea4928e89ce3dd154ca85fa14"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0078.png",
+      "bytes": 242178,
+      "sha256": "47ed9b9f98a1ea987c02bfddc609c1564b4bee89dbd706dea599f41e8ef04bb1"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0090.png",
+      "bytes": 235530,
+      "sha256": "166d1f7dd64ea286663d9f47fa5f2623c1bc31ac7ab82db2e1e73969bff58aa1"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0104.png",
+      "bytes": 235295,
+      "sha256": "671c64287094088562559b90a6a5d5dff12d41c26d9739ddcc5a2296374ac204"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0120.png",
+      "bytes": 236857,
+      "sha256": "5d6710515273628c76913068382d2f30963b3da0ecb226da0794b86a804e431f"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0150.png",
+      "bytes": 237066,
+      "sha256": "a24f924c25c00f1edd4c995f1f228adda8f1cf6659c2117eeef00840c39fa5b1"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0271.png",
+      "bytes": 267147,
+      "sha256": "e75886af99461ff3c9f703d51b10e70b81dee46aaddd3d2e758067641689cd51"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0361.png",
+      "bytes": 290678,
+      "sha256": "9cbb94f94576b4e76466839d2a3328d587b622c4b14568b9667f91d335a5e104"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0375.png",
+      "bytes": 297442,
+      "sha256": "0f07ccef86b877e1b0fcf723b8ad834dcc9bd5672f5bd672d63b66049b6ef9a9"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0385.png",
+      "bytes": 289812,
+      "sha256": "57d6fb2ef730a52a93dee8c0cb4a3d9686a440637f65d45852a2ce288dcdc1a7"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0392.png",
+      "bytes": 287426,
+      "sha256": "a576c8a2ee092f7e9dc4e48ab405c04084319ee49ad8af60c882b819711608c0"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0412.png",
+      "bytes": 290444,
+      "sha256": "469d42777efda051036a58ba9bf8173022a9ea35839726e5758d0d1d1d84b91e"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0500.png",
+      "bytes": 297487,
+      "sha256": "fe065920504cc418a142dce24bb94d960317ca8ac0b5afd52b0ba5e052453122"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0631.png",
+      "bytes": 281652,
+      "sha256": "0060a623020ed6bfdd94333abcb9ff0a85ab64b8ba48bd3737b56fe254aeb1bb"
+    },
+    {
+      "path": "wip_evidence/probe18_r17/still_f0720.png",
+      "bytes": 278657,
+      "sha256": "c15160367f3c22a0ea2d817ccf659508ce5103c530240fe31f5c8be44ee978e7"
+    }
+  ]
+}
